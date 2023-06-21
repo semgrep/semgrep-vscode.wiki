@@ -3,12 +3,9 @@ Welcome to the semgrep-vscode wiki!
 # Main VS code video
 https://github.com/returntocorp/semgrep-vscode/assets/626337/b08d17b6-3fb7-46fe-93ec-09f9257d58a3
 
-
-
-## Seeing vulnerability details
+## Seeing vulnerability details video
 
 https://github.com/returntocorp/semgrep-vscode/assets/626337/49033d56-f4f4-4b70-8318-1b0ea8e991b5
-
 
 ## Autofix video
 
